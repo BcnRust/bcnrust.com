@@ -21,6 +21,8 @@ export default function Home() {
           <SocialLink text="discord" iconSrc="/icons/discord.webp" url="https://discord.gg/vXVXKDyzXY" />
           <SocialLink text="youtube" iconSrc="/icons/youtube.webp" url="https://www.youtube.com/@bcnrust" />
           <SocialLink text="meetup" iconSrc="/icons/meetup.webp" url="https://www.meetup.com/bcnrust/" />
+          <SocialLink text="twitter" iconSrc="/icons/twitter.webp" url="https://twitter.com/bcnrust" />
+          <SocialLink text="github" iconSrc="/icons/github.webp" url="https://github.com/BcnRust/" />
         </div>
       </main >
     </div >
