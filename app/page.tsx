@@ -19,8 +19,8 @@ export default function Home() {
         </div>
         <div className="h-fit w-full flex flex-row justify-center items-center font-mono gap-5">
           <SocialLink text="discord" iconSrc="/icons/discord.webp" url="https://discord.gg/vXVXKDyzXY" />
-          <SocialLink text="youtube" iconSrc="/icons/youtube.webp" url="" />
-          <SocialLink text="meetup" iconSrc="/icons/meetup.webp" url="" />
+          <SocialLink text="youtube" iconSrc="/icons/youtube.webp" url="https://www.youtube.com/@bcnrust" />
+          <SocialLink text="meetup" iconSrc="/icons/meetup.webp" url="https://www.meetup.com/bcnrust/" />
         </div>
       </main >
     </div >
