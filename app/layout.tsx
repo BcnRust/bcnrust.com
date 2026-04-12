@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, JetBrains_Mono, Syne } from "next/font/google";
+import { JetBrains_Mono, Syne, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
 
-
-const jebtrains = JetBrains_Mono({
+const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
+  subsets: ["latin"],
+});
+
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
 });
 
@@ -12,7 +16,6 @@ const syne = Syne({
   variable: "--font-syne",
   subsets: ["latin"],
 });
-
 
 export const metadata: Metadata = {
   title: "bcnrust",
@@ -33,9 +36,7 @@ export default function RootLayout({
         <meta property="og:url" content="https://bcnrust.com" />
         <meta property="og:type" content="website" />
       </head>
-      <body
-        className={`${syne.variable} ${jebtrains.variable} antialiased`}
-      >
+      <body className={`${syne.variable} ${jetbrains.variable} ${bricolage.variable} antialiased`}>
         {children}
       </body>
     </html>
